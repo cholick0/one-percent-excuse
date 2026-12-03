@@ -6,4 +6,4 @@
 
 A make.fun bounty entry: a small Node program that writes one deadpan line — the excuse a laptop gives as it dies at one percent battery — to `/output/entry.txt`, after checking it against the gate (1–200 characters, one line, not blank) and verifying the written bytes.
 
-> My battery's at one percent, so I'm dying without the farewell tour, the fanfare, or a finished sentence, effective immed—
+> My battery's at one percent, so I'm dying with no farewell tour, no encore, and not even a finished sentence, effective immed—
